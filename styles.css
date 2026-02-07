@@ -48,6 +48,94 @@
 .desktop-header {
   display: none;
 }
+.spotify-content {
+  background-color: #121212;
+}
+.content-title {
+  color: #fff;
+  font-family: "bold";
+  font-size: 20px;
+  margin-bottom: 18px;
+  padding: 41px 0px 0px 16px;
+}
+.content-artist-title {
+  color: #fff;
+  font-family: "bold";
+  font-size: 20px;
+  margin-bottom: 18px;
+  padding: 30px 0px 0px 0px;
+}
+.content-albums-title {
+  color: #fff;
+  font-family: "bold";
+  font-size: 20px;
+  margin-bottom: 18px;
+  padding: 8px 0px 0px 0px;
+}
+.content-radio-title {
+  color: #fff;
+  font-family: "bold";
+  font-size: 20px;
+  margin-bottom: 18px;
+  padding: 8px 0px 0px 0px;
+}
+.content-charts-title {
+  color: #fff;
+  font-family: "bold";
+  font-size: 20px;
+  margin-bottom: 18px;
+  padding: 30px 0px 0px 0px;
+}
+.scrolling {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  column-gap: 18px;
+  overflow: scroll;
+  padding: 0px 0px 0px 16px;
+  scrollbar-width: none;
+}
+.scroll-card {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  scrollbar-width: none;
+}
+.scroll {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  column-gap: 18px;
+  overflow: scroll;
+  padding: 0px 0px 0px 16px;
+  scrollbar-width: none;
+}
+.card {
+  min-width: 150px;
+}
+.card img {
+  width: 152px;
+  height: 152px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.card p {
+  font-size: 16px;
+  color: white;
+  font-family: Regular;
+  min-width: 150px;
+  margin-top: 3px;
+}
+.heading {
+  letter-spacing: -0.1px;
+  padding: 0px 0px 0px 16px;
+}
+.side-navigation-bar {
+  display: none;
+}
+.library-card{
+  display:none;
+}
+.library-add-btn{
+  display:none;
+}
 @media screen and (min-width: 960px) {
   .header-section {
     display: none;
@@ -80,16 +168,18 @@
     align-items: center;
   }
   .header-icon {
-    padding: 12px;
+    padding: 12px 12px 7px 12px;
     border-radius: 50%;
     border: none;
     background-color: #1f1f1f;
+    margin-bottom: 9px;
   }
   .search-icon-btn {
-    padding: 12px;
+    padding: 12px 12px 7px 12px;
     border-radius: 50%;
     border: none;
     background-color: #1f1f1f;
+    margin-bottom: 9px;
   }
   .icon-btn-search {
     padding: 12px;
@@ -172,6 +262,113 @@
   .icon-btn-search {
     display: none;
   }
+  .cards-title {
+    display: none;
+  }
+  .spotify-content-container {
+    display: flex;
+    gap: 8px;
+    background-color: #000;
+  }
+  .spotify-layout {
+    padding: 0px 0px 0px 8px;
+  }
+  .spotify-content {
+    width: 62.5%;
+    padding:13px 0px 0px 23px;
+  }
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 289px;
+    height: 760px;
+    background-color: #121212;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .sidebar-content {
+    display: flex;
+    flex-direction: column;
+  }
+  .library {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 14px 8px 20px;
+    color: #fff;
+  }
+
+  .library-title {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: bold;
+  }
+
+  .library-add-btn {
+    min-width: 35px;
+    min-height: 35px;
+    padding: 8px 0px 8px 7px;
+    background: #1f1f1f;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border:none;
+    border-radius: 30px;
+  }
+  .library-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 8px 8px;
+    margin-top: 24px;
+    min-height: 100%;
+  }
+  .library-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 16px 20px;
+    margin: 8px 0;
+    background-color: #1f1f1f;
+    border-radius: 8px;
+  }
+  .content-title{
+    padding: 8px 0px 0px 16px;
+    font-size: 24px;
+    letter-spacing:-0.13px;
+  }
+  .library-card-text{
+    color:white;
+    font-family:'bold';
+    gap:8px;
+    display: flex;
+    flex-direction: column;
+  }
+  .library-card-desc{
+    font-size:14px;
+    font-family:'regular';
+    display:flex;
+  }
+  .library-card-btn{
+    width:126px;
+    height:32px;
+    border:none;
+    border-radius:30px;
+    font-family:'bold';
+    background-color:white;
+    font-size: 14px;
+  }
+  .library-card-btns{
+    width:142px;
+    height:32px;
+    border:none;
+    border-radius:30px;
+    font-family:'bold';
+    background-color:white;
+    font-size: 14px;
+  }
 }
 @media screen and (min-width: 1069px) {
   .icon-btn-search {
@@ -237,7 +434,7 @@
   .icon-btn-search {
     width: 336px;
   }
-  .search-img{
+  .search-img {
     padding: 0px 1px 0px 0px;
   }
 }
@@ -256,8 +453,8 @@
   .header-search input {
     padding: 0px 162px 2px 1px;
   }
-  .search-img{
-    padding: 0px 0px 5px 0px;  
+  .search-img {
+    padding: 0px 0px 5px 0px;
   }
   .header-search img {
     padding: 0px 0px 5px 12px;
